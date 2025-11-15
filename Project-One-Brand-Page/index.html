@@ -1,0 +1,37 @@
+<!doctype html> 
+<!-- tells the browser that this file is an HTML5 document -->
+
+<html lang="en">
+  <!-- the whole website is inside this <html> tag -->
+  <!-- lang="en" means the page is written in English -->
+
+  <head>
+    <!-- the <head> stores settings and information about the page -->
+
+    <meta charset="UTF-8" />
+    <!-- sets the text format so all characters display correctly -->
+<!-- <style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style> -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <!-- sets the small icon you see on the browser tab -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- makes the website look good on mobile by controlling zoom and width -->
+
+    <title>npm</title>
+    <!-- the title that appears in the browser tab -->
+  </head>
+
+  <body>
+    <!-- the visible part of the webpage -->
+
+    <div id="root"></div>
+    <!-- this empty div is where the entire React app will be shown -->
+    <!-- React takes control of this div and puts your components inside it -->
+
+    <script type="module" src="/src/main.jsx"></script>
+    <!-- loads your main.jsx file so React can start running -->
+    <!-- type="module" allows modern JavaScript features to work -->
+  </body>
+</html>
